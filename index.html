@@ -29,15 +29,15 @@
          
        </div> 
       <div class="main-card-sec-container">
-            <p> Daily </p>
-            <p> Weekly </p>
-            <p> Monthly </p>
+            <p id="daily"> Daily </p>
+            <p id="weekly"> Weekly </p>
+            <p id="monthly"> Monthly </p>
       </div>
     </div>
 
    
     
-  <div class="card grid-work"> 
+  <div class="card grid-work " data-card="work"> 
     <div class="top-banner-card work">
       <img src="/images/icon-work.svg" alt="">
     </div>
@@ -47,8 +47,8 @@
           <img src="images/icon-ellipsis.svg" alt="">
       </div>
       <div class="card-body">
-   <h1> 5hrs </h1><!-- daily -->
-  <p>Previous - 7hrs</p>   <!-- daily -->
+   <h1 class="hour"> 5hrs </h1><!-- daily -->
+  <p class="previous-hour">Previous - 7hrs</p>   <!-- daily -->
         <!--  32hrs  weekly 
     Previous - 36hrs  weekly 
             103hrs  monthly 
@@ -58,7 +58,7 @@
   </div>
    
     
-  <div class="card grid-play">  
+  <div class="card grid-play" data-card="play">  
     <div class="top-banner-card play">
       <img src="/images/icon-play.svg" alt="">
     </div>
@@ -68,8 +68,8 @@
           <img src="images/icon-ellipsis.svg" alt="">
       </div>
       <div class="card-body">
-  <h1>1hr</h1> <!-- daily -->
-  <p>Previous - 2hrs</p> <!-- daily -->
+  <h1 class="hour">1hr</h1> <!-- daily -->
+  <p class="previous-hour">Previous - 2hrs</p> <!-- daily -->
 <!--  10hrs  weekly 
   Previous - 8hrs  weekly 
   23hrs  monthly 
@@ -78,7 +78,7 @@
       </div>
   </div>
     
-  <div class="card grid-study">  
+  <div class="card grid-study" data-card="study">  
     <div class="top-banner-card study">
       <img src="/images/icon-study.svg" alt="">
     </div>
@@ -88,33 +88,30 @@
           <img src="images/icon-ellipsis.svg" alt="">
       </div>
       <div class="card-body">
-  <h1> 0hrs </h1> <!-- daily -->
-  <p> Previous - 1hr </p> <!-- daily -->
- <!-- 4hrs  weekly 
-  Previous - 7hrs  weekly 
-  13hrs  monthly 
-  Previous - 19hrs  monthly -->
+  <h1 class="hour"> 0hrs </h1> <!-- daily -->
+  <p class="previous-hour"> Previous - 1hr </p> <!-- daily -->
+ 
       </div>
       </div>
   </div>
    
-  <div class="card grid-excersise">  
+  <div class="card grid-excersise" data-card="exercise">  
      <div class="top-banner-card excersise ">
       <img src="/images/icon-exercise.svg" alt="">
     </div>
  <div class="card-content">
       <div class="card-header">
-          <h2> Excersise </h2>
+          <h2> Exercise </h2>
           <img src="images/icon-ellipsis.svg" alt="">
       </div>
       <div class="card-body">
- <h1> 1hr </h1><!-- daily -->
- <p> Previous - 1hr </p> <!-- daily -->
+ <h1 class="hour"> 1hr </h1><!-- daily -->
+ <p class="previous-hour"> Previous - 1hr </p> <!-- daily -->
       </div>
  </div>
   </div>
    
-  <div class="card grid-social"> 
+  <div class="card grid-social" data-card="social" > 
     <div class="top-banner-card social">
     <img src="/images/icon-social.svg" alt="">
    </div> 
@@ -124,13 +121,13 @@
           <img src="images/icon-ellipsis.svg" alt="">
       </div>
       <div class="card-body">
-  <h1> 1hr </h1> <!-- daily -->
-  <p> Previous - 3hrs </p> <!-- daily -->
+  <h1 class="hour"> 1hr </h1> <!-- daily -->
+  <p class="previous-hour"> Previous - 3hrs </p> <!-- daily -->
       </div>
   </div>
   </div>
    
-   <div class="card grid-self-care">  
+   <div class="card grid-self-care" data-card="self-care">  
     <div class="top-banner-card self-care">
     <img src="/images/icon-self-care.svg" alt="">
    </div>
@@ -140,8 +137,8 @@
           <img src="images/icon-ellipsis.svg" alt="">
       </div>
       <div class="card-body">
-  <h1>0hrs </h1><!-- daily -->
-  <p> Previous - 1hr </p><!-- daily -->
+  <h1 class="hour">0hrs </h1><!-- daily -->
+  <p class="previous-hour"> Previous - 1hr </p><!-- daily -->
       </div>
   </div>
   </div>
@@ -150,5 +147,6 @@
   
  
   </div>
+  <script src="script.js"></script>
 </body>
 </html>
